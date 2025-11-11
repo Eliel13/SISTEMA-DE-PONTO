@@ -1,0 +1,8 @@
+{
+  "description": "A comprehensive time and attendance system with facial recognition and geolocation for clocking in/out.",
+  "requestFramePermissions": [
+    "camera",
+    "geolocation"
+  ],
+  "name": ""
+}
